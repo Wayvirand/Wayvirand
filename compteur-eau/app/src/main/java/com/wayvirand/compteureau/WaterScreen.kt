@@ -122,7 +122,7 @@ private fun GoalsCard(log: WaterLog, onGoalChange: (Int) -> Unit, onGlassMlChang
             Text(stringResource(R.string.goals), style = MaterialTheme.typography.titleLarge)
             Stepper(
                 label = stringResource(R.string.daily_goal),
-                value = stringResource(R.string.value_glasses, log.goal),
+                value = pluralStringResource(R.plurals.value_glasses, log.goal, log.goal),
                 canDecrease = log.goal > WaterLog.MIN_GOAL,
                 canIncrease = log.goal < WaterLog.MAX_GOAL,
                 onChange = onGoalChange,
