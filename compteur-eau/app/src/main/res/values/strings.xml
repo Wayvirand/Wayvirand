@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Compteur d\'eau</string>
+    <string name="today">Aujourd\'hui</string>
+    <string name="progress_glasses">%1$d / %2$d</string>
+    <string name="glasses_unit">verres</string>
+    <string name="volume_progress">%1$d ml sur %2$d ml</string>
+    <plurals name="remaining">
+        <item quantity="one">Encore %1$d verre pour atteindre l\'objectif</item>
+        <item quantity="other">Encore %1$d verres pour atteindre l\'objectif</item>
+    </plurals>
+    <string name="goal_reached">Objectif atteint, bravo !</string>
+    <string name="add_glass">Ajouter un verre</string>
+    <string name="remove_glass">Retirer un verre</string>
+    <string name="goals">Mes objectifs</string>
+    <string name="daily_goal">Objectif par jour</string>
+    <string name="glass_size">Taille du verre</string>
+    <plurals name="value_glasses">
+        <item quantity="one">%1$d verre</item>
+        <item quantity="other">%1$d verres</item>
+    </plurals>
+    <string name="value_ml">%1$d ml</string>
+    <string name="decrease">Diminuer : %1$s</string>
+    <string name="increase">Augmenter : %1$s</string>
+    <string name="last_days">7 derniers jours</string>
+    <plurals name="streak">
+        <item quantity="one">Série en cours : %1$d jour</item>
+        <item quantity="other">Série en cours : %1$d jours</item>
+    </plurals>
+    <string name="day_summary">%1$s : verres bus %2$d sur %3$d</string>
+</resources>
